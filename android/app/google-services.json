@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "512425687686",
+    "project_id": "artisan-app-6b44b",
+    "storage_bucket": "artisan-app-6b44b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512425687686:android:03e99be4b031ab30e6af07",
+        "android_client_info": {
+          "package_name": "com.example.artisan_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "512425687686-u5qpo4a4afji2qv46rklft32gj4ljd1v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMs6POAhqyvWGD9Xyp_8LJGxaBlBP8pJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "512425687686-88vvk12jnplt86mo5650iu07nhj7stjd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
